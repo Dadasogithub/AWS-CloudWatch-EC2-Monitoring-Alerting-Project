@@ -33,7 +33,11 @@ In modern cloud environments, monitoring is critical for maintaining performance
 
 
 ##  Screenshots -- 
+
 ![Screenshot](/Screeshots/CLoudwatch-CPU-utilisation.png)
 ![Screenshot](/Screeshots/Cloudwatch-instances.png)
 ![Screenshot](/Screeshots/Cloudwatch-metrics.png)
 ![Screenshot](/Screeshots/python.png)
+
+ - Received alert message due to high utilization of CPU
+ ![Screenshot](/Screeshots/Alert-mail.png)
